@@ -1,0 +1,8 @@
+MAKANAN,Nasi Ayam Pop,35000.0,Ayam
+MAKANAN,Nasi Ayam Gulai,30000.0,Ayam
+MAKANAN,Nasi Rendang,45000.0,Daging
+MAKANAN,Nasi Kalio,40000.0,Daging
+MINUMAN,Es Sirup,10000.0,Dingin
+MINUMAN,Jus Alpukat,15000.0,Jus
+MINUMAN,Jus Mangga,15000.0,Jus
+MINUMAN,Es Jeruk,12000.0,Dingin
